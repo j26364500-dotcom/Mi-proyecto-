@@ -1,1 +1,2 @@
 Línea 1: Versión inicial del proyecto
+Línea 2: Agregada funcionalidad de prueba
