@@ -8,12 +8,9 @@ Proyecto ficticio para practicar control de versiones con Git y GitHub.
 git clone https://github.com/j26364500-dotcom/Mi-proyecto-.git  
 cd Mi-proyecto 
 
-# COMO CONTRIBUIR
-
-Crea una rama desde main 
-Haz commits descriptivos 
-Abre un Pull Request 
-
-# EJECUCION
-
-Abre proyecto.txt en cualquier editor de texto. 
+CÓMO CONTRIBUIR
+Crea una rama desde main
+Haz commits descriptivos
+Abre un Pull Request
+EJECUCIÓN
+Abre proyecto.txt en cualquier editor de texto.
